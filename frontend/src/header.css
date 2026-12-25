@@ -1,0 +1,11 @@
+/* home header: sign in and sign up only */
+.landing-page .reference-landing-nav .landing-actions { display:flex !important; align-items:center; gap:10px; margin-left:auto; }
+.landing-page .reference-landing-nav .landing-actions .signin-link, .landing-page .reference-landing-nav .landing-actions .button { display:inline-flex !important; align-items:center; gap:7px; min-height:40px; padding:0 18px; border-radius:999px; font-size:13px; font-weight:700; white-space:nowrap; }
+.landing-page .reference-landing-nav .signin-link { color:#F7F1E8; background:#3A2418; border:1px solid #D5C4AE; }
+.landing-page .reference-landing-nav .signin-link:hover { background:#F7F1E8; color:#1A120E; }
+@media (max-width:420px) { .landing-page .reference-landing-nav { padding:0 12px; gap:8px; } .landing-page .reference-landing-nav .brand-logo-frame { width:96px; } .landing-page .reference-landing-nav .landing-actions .signin-link, .landing-page .reference-landing-nav .landing-actions .button { padding:0 11px; font-size:12px; } }
+
+/* job seeker / recruiter switch */
+.signin-switch { display:grid; grid-template-columns:1fr 1fr; gap:4px; margin:0 0 18px; padding:4px; border-radius:999px; background:#EFE6DA; }
+.signin-switch a { display:flex; align-items:center; justify-content:center; gap:7px; min-height:38px; border-radius:999px; color:#3A2418; font-size:13px; font-weight:700; }
+.signin-switch a.active { background:#3A2418; color:#F7F1E8; box-shadow:0 4px 12px rgba(58,36,24,.25); }

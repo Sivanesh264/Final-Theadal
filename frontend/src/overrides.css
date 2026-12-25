@@ -1,0 +1,7 @@
+.job-filter-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:10px;padding-top:10px;border-top:1px solid #EFE6DA}.job-filter-row .field{gap:4px}.job-filter-row .field>span{font-size:8px;color:#4A4A46}.job-filter-row .field input,.job-filter-row .field select{height:34px;padding:7px 9px;font-size:9px}.mobile-nav-panel{position:absolute;z-index:10;top:calc(100% - 1px);left:0;right:0;display:flex;flex-direction:column;padding:11px 18px 15px;border:1px solid #EFE6DA;background:#F7F1E8;box-shadow:0 12px 22px rgba(26, 18, 14,.08)}.mobile-nav-panel a{padding:11px 2px;border-bottom:1px solid #EFE6DA;color:#3A2418;font-size:11px;font-weight:600}.mobile-nav-panel a:last-child{border-bottom:0;color:#3A2418}.landing-nav{position:relative}
+@media(max-width:620px){.job-filter-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mobile-nav-panel{display:flex}}
+.application-next{gap:8px;flex-wrap:wrap}
+.application-employer-btn{background:#D5C4AE;color:#1A120E;border-color:#C4AE92;font-weight:700}
+.application-employer-btn:hover:not(:disabled){background:#C4AE92;color:#1A120E}
+.application-withdraw-btn{background:#FEE2E2;color:#991B1B;border-color:#FCA5A5;font-weight:700}
+.application-withdraw-btn:hover:not(:disabled){background:#FCA5A5;color:#7F1D1D}

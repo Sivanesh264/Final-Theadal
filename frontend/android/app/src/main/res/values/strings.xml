@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">THEADAL</string>
+    <string name="title_activity_main">THEADAL</string>
+    <string name="package_name">com.theadal.mobile</string>
+    <string name="custom_url_scheme">com.theadal.mobile</string>
+</resources>

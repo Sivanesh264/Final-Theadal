@@ -1,0 +1,44 @@
+/* Animated career backdrop. Imported last so it takes precedence over the older page gradients. */
+.career-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; z-index: 0; }
+.career-backdrop-fixed { position: fixed; z-index: -1; height: 100vh; height: 100lvh; }
+
+/* let the page layer show through */
+:root { background: #F7F1E8; }
+body,
+.reference-shell,
+.employer-shell,
+.public-browse-page,
+.landing-page { background: transparent; }
+
+/* retire the older blurred blobs so only one motion system runs */
+.landing-page { animation: none; }
+.landing-page::before,
+.reference-hero::before,
+.reference-hero::after { display: none; }
+
+/* headers were tuned for dark page gradients; keep them solid on the light backdrop */
+.reference-shell .reference-header,
+.employer-shell .employer-topbar,
+.reference-landing-nav,
+.public-browse-header { background: rgba(26, 18, 14, .93); }
+
+/* landing hero */
+.reference-hero { background: #1A120E; animation: none; isolation: isolate; }
+.reference-hero > .career-backdrop { position: absolute; z-index: 0; }
+
+/* sign in, register, reset */
+.reference-auth-panel { position: relative; isolation: isolate; }
+.reference-auth-panel > .career-backdrop { z-index: -1; -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent); mask-image: linear-gradient(90deg, #000 70%, transparent); }
+
+/* OTP screen */
+.auth-otp-screen { position: relative; isolation: isolate; background: #1A120E; }
+.auth-otp-screen > .auth-otp-card { position: relative; z-index: 1; }
+
+@media print { .career-backdrop { display: none; } }
+
+/* keep the "popular searches" chips visible against the hero */
+.reference-hero .popular-searches button { border: 1px solid rgba(213, 196, 174, .28); }
+
+/* dashboard welcome banner: the globe sits above the banner colour, below its text */
+.reference-content .dashboard-welcome { position: relative; isolation: isolate; overflow: hidden; }
+.reference-content .dashboard-welcome > .career-backdrop { position: absolute; z-index: -1; }
